@@ -30,7 +30,7 @@ on:
 
 
 env:
-  INFRA_REVISION: cbd30f98224f82919fc5b12211aed49c36aef308
+  INFRA_REVISION: c61d9b7f3f6f5a7b564c8fbb901cfe7aaf924a3b
   PUBLISH_REQUESTED: ${{ inputs.publish }}
   PROD_DEPLOY_ENABLED: ${{ vars.PROD_DEPLOY_ENABLED }}
 
